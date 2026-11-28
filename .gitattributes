@@ -1,0 +1,8 @@
+# Los dorados se comparan byte a byte contra el texto que genera el simulador
+# (internal/render/golden_test.go arma el esperado con \n). Con
+# core.autocrlf=true y sin atributos, un checkout de Windows los bajaba con
+# \r\n y las diez pruebas de internal/render fallaban por el salto de línea, no
+# por el contenido. `eol=lf` manda sobre core.autocrlf: el archivo vive en LF
+# tanto en el índice como en la copia de trabajo, en cualquier sistema.
+testdata/golden/*.txt   text eol=lf
+testdata/golden/*.jsonl text eol=lf
