@@ -9,14 +9,29 @@ type TFHKAResult struct {
 	Params []any
 }
 
+// NormalizeCommandLine quita el terminador de línea y los espacios finales de
+// un comando, pero NUNCA los iniciales: en TFHKA el primer carácter del renglón
+// es el prefijo de impuesto, y un espacio significa EXENTO. Todo el que reciba
+// comandos (HTTP, serial, TCP, consola) tiene que normalizar con esto y no con
+// strings.TrimSpace, que es exactamente lo que borraba ese prefijo.
+func NormalizeCommandLine(linea string) string {
+	return strings.TrimRight(linea, " \t\r\n")
+}
+
 // ParseTFHKA parses a TFHKA ASCII command.
 //
-// This mirrors fiscalsim/protocol.py:parse_tfhka_command *exactly*, including
-// the leading str.strip() which means an item whose tax prefix is a space
-// (exempt) is stripped away and reported as UNKNOWN. That quirk is part of
-// the reference behaviour and is asserted by the golden tests.
+// Se aparta a propósito de fiscalsim/protocol.py:parse_tfhka_command en una
+// sola cosa: la referencia hace str.strip() y tira el espacio inicial, que en
+// TFHKA ES EL PREFIJO DEL ARTÍCULO EXENTO. Copiado tal cual, un renglón exento
+// («    1.000      5.00CORTE DE RES») se convertía en «1.000…», no se reconocía
+// y la impresora contestaba «Comando desconocido»: la carne, el arroz y la
+// harina no salían en el ticket aunque la venta estuviera cobrada. Aquí se
+// recorta sólo el final de línea (NormalizeCommandLine).
+//
+// La divergencia queda registrada, con las pruebas doradas que la fijan, en
+// testdata/golden/DESVIO-REFERENCIA.md.
 func ParseTFHKA(data string) (string, []any) {
-	data = strings.TrimSpace(data)
+	data = NormalizeCommandLine(data)
 	if data == "" {
 		return "", nil
 	}

@@ -223,7 +223,7 @@ func serialLoop(sim *simulator.Simulator, port serialPort, logger func(string)) 
 			if idx < 0 {
 				break
 			}
-			line := strings.TrimSpace(string(buf[:idx]))
+			line := protocol.NormalizeCommandLine(string(buf[:idx]))
 			buf = buf[idx+sep:]
 			if line == "" {
 				continue
@@ -243,11 +243,13 @@ func interactiveLoop(sim *simulator.Simulator, logger func(string)) {
 		if !in.Scan() {
 			return
 		}
-		line := strings.TrimSpace(in.Text())
-		if line == "" {
+		line := protocol.NormalizeCommandLine(in.Text())
+		if strings.TrimSpace(line) == "" {
 			continue
 		}
-		switch strings.ToLower(line) {
+		// Las palabras de la consola no llevan espacio delante; se comparan
+		// sin él para que «  help» siga funcionando.
+		switch strings.ToLower(strings.TrimSpace(line)) {
 		case "quit", "exit":
 			return
 		case "help":

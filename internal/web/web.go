@@ -13,8 +13,8 @@ import (
 	"strings"
 
 	"simuladorfiscalgo/internal/orderedmap"
-	"simuladorfiscalgo/internal/pyfmt"
 	"simuladorfiscalgo/internal/protocol"
+	"simuladorfiscalgo/internal/pyfmt"
 	"simuladorfiscalgo/internal/simulator"
 	"simuladorfiscalgo/internal/state"
 )
@@ -594,7 +594,9 @@ func Handler(p *Panel) http.Handler {
 		body := readBody(r)
 		sim := p.Get(brandOf(body))
 		command, _ := body["command"].(string)
-		command = strings.TrimSpace(command)
+		// NormalizeCommandLine y no TrimSpace: el espacio inicial de un
+		// renglón TFHKA es el prefijo de exento y hay que conservarlo.
+		command = protocol.NormalizeCommandLine(command)
 		if command == "" {
 			writeJSON(w, map[string]string{"error": "command required"}, http.StatusBadRequest)
 			return

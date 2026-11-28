@@ -4,13 +4,13 @@
 {"scenario": "invoice_full", "i": 3, "command": "!   2.000     50.00HARINA 1KG MAIZ", "response": "0|Item|HARINA 1KG MAIZ|2.000|50.00|13.79|100.00"}
 {"scenario": "invoice_full", "i": 4, "command": "\"   3.000     10.50PAN TAJADO", "response": "0|Item|PAN TAJADO|3.000|10.50|2.33|31.50"}
 {"scenario": "invoice_full", "i": 5, "command": "#   1.000    100.00LICOR PREMIUM", "response": "0|Item|LICOR PREMIUM|1.000|100.00|23.08|100.00"}
-{"scenario": "invoice_full", "i": 6, "command": "    1.000      5.00ARTICULO EXENTO", "response": "ERROR|0x50|Comando desconocido"}
-{"scenario": "invoice_full", "i": 7, "command": "3", "response": "0|Subtotal: 192.30 + 39.20 = 231.50"}
-{"scenario": "invoice_full", "i": 8, "command": "1001031.00", "response": "0|Pago: 1031.00|Pendiente: -799.50"}
-{"scenario": "invoice_full", "i": 9, "command": "101", "response": "0|Factura 1|Total: 231.50|Impreso:1"}
-{"scenario": "invoice_full", "i": 10, "command": "S1", "response": "0|MLTFHKA001|J-12345678-9|1|0|1|0|0|0|231.50|<TS>"}
-{"scenario": "invoice_full", "i": 11, "command": "U0X", "response": "0|Reporte X #1|Ventas: 231.50|IVA: 39.20|Impreso:2"}
-{"scenario": "invoice_full", "i": 12, "command": "U0Z", "response": "0|Reporte Z #1|Ventas: 231.50|IVA: 39.20|Impreso:3"}
+{"scenario": "invoice_full", "i": 6, "command": "    1.000      5.00ARTICULO EXENTO", "response": "0|Item|ARTICULO EXENTO|1.000|5.00|0.00|5.00"}
+{"scenario": "invoice_full", "i": 7, "command": "3", "response": "0|Subtotal: 197.30 + 39.20 = 236.50"}
+{"scenario": "invoice_full", "i": 8, "command": "1001031.00", "response": "0|Pago: 1031.00|Pendiente: -794.50"}
+{"scenario": "invoice_full", "i": 9, "command": "101", "response": "0|Factura 1|Total: 236.50|Impreso:1"}
+{"scenario": "invoice_full", "i": 10, "command": "S1", "response": "0|MLTFHKA001|J-12345678-9|1|0|1|0|0|0|236.50|<TS>"}
+{"scenario": "invoice_full", "i": 11, "command": "U0X", "response": "0|Reporte X #1|Ventas: 236.50|IVA: 39.20|Impreso:2"}
+{"scenario": "invoice_full", "i": 12, "command": "U0Z", "response": "0|Reporte Z #1|Ventas: 236.50|IVA: 39.20|Impreso:3"}
 {"scenario": "payments_discounts", "i": 0, "command": "!   1.000    100.00SERVICIO", "response": "0|Item|SERVICIO|1.000|100.00|13.79|100.00"}
 {"scenario": "payments_discounts", "i": 1, "command": "70010.00", "response": "0|Descuento: 10.00"}
 {"scenario": "payments_discounts", "i": 2, "command": "7015.00", "response": "0|Recargo: 5.00"}
@@ -60,7 +60,7 @@
 {"scenario": "status_matrix", "i": 9, "command": "4", "response": "0|OK"}
 {"scenario": "status_matrix", "i": 10, "command": "@COMENTARIO prueba", "response": "0|Comentario"}
 {"scenario": "errors", "i": 0, "command": "", "response": "ERROR|0x50|Comando desconocido"}
-{"scenario": "errors", "i": 1, "command": " basura ", "response": "ERROR|0x50|Comando desconocido"}
+{"scenario": "errors", "i": 1, "command": " basura ", "response": "ERROR|0x50|Item format invalid"}
 {"scenario": "errors", "i": 2, "command": "ZZZZ", "response": "ERROR|0x50|Comando desconocido"}
 {"scenario": "errors", "i": 3, "command": "d", "response": "ERROR|0x50|Comando desconocido"}
 {"scenario": "errors", "i": 4, "command": "100", "response": "ERROR|0x50|could not convert string to float: ''"}

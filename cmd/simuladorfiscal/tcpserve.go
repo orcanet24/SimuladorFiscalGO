@@ -13,9 +13,9 @@ import (
 	"os"
 	"os/signal"
 	"path/filepath"
-	"strings"
 	"syscall"
 
+	"simuladorfiscalgo/internal/protocol"
 	"simuladorfiscalgo/internal/simulator"
 )
 
@@ -89,7 +89,7 @@ func handleServeConn(sim *simulator.Simulator, conn net.Conn, log func(string)) 
 	scanner := bufio.NewScanner(conn)
 	scanner.Buffer(make([]byte, 0, 4096), 64*1024)
 	for scanner.Scan() {
-		line := strings.TrimSpace(scanner.Text())
+		line := protocol.NormalizeCommandLine(scanner.Text())
 		if line == "" {
 			continue
 		}
