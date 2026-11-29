@@ -1,8 +1,8 @@
 {
- "saved_at": "2026-11-15T18:32:54.6086576-04:00",
+ "saved_at": "2026-11-28T15:54:51.4129224-04:00",
  "brand": "TFHKA",
  "model": "TFHKA",
- "command_count": 24,
+ "command_count": 39,
  "history": [
   {
    "seq": 1,
@@ -171,6 +171,111 @@
    "command": "101",
    "response": "0|Factura 3|Total: 10.00|Impreso:10",
    "ok": true
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-28T14:39:14.981",
+   "command": "1.000     18.50Corte de res",
+   "response": "ERROR|0x50|Comando desconocido",
+   "ok": false
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-28T15:12:06.683",
+   "command": "!   2.000      8.00Sazón completo 500 g",
+   "response": "0|Item|Sazón completo 500 g|2.000|8.00|2.21|16.00",
+   "ok": true
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-28T15:12:06.686",
+   "command": "1.000     18.50Corte de res",
+   "response": "ERROR|0x50|Comando desconocido",
+   "ok": false
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-28T15:13:43.673",
+   "command": "!   1.000      8.00Sazón completo 500 g",
+   "response": "0|Item|Sazón completo 500 g|1.000|8.00|1.10|8.00",
+   "ok": true
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-28T15:13:43.676",
+   "command": "3",
+   "response": "0|Subtotal: 20.69 + 3.31 = 24.00",
+   "ok": true
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-28T15:13:43.679",
+   "command": "1009.28",
+   "response": "0|Pago: 9.28|Pendiente: 14.72",
+   "ok": true
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-28T15:13:43.682",
+   "command": "101",
+   "response": "0|Factura 4|Total: 24.00|Impreso:11",
+   "ok": true
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-28T15:54:34.610",
+   "command": "!   1.000     20.00SAZON 500G",
+   "response": "0|Item|SAZON 500G|1.000|20.00|2.76|20.00",
+   "ok": true
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-28T15:54:34.837",
+   "command": "3",
+   "response": "0|Subtotal: 17.24 + 2.76 = 20.00",
+   "ok": true
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-28T15:54:35.050",
+   "command": "10023.20",
+   "response": "0|Pago: 23.20|Pendiente: -3.20",
+   "ok": true
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-28T15:54:35.254",
+   "command": "101",
+   "response": "0|Factura 5|Total: 20.00|Impreso:12",
+   "ok": true
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-28T15:54:50.947",
+   "command": "!   1.000     20.00SAZON 500G",
+   "response": "0|Item|SAZON 500G|1.000|20.00|2.76|20.00",
+   "ok": true
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-28T15:54:51.105",
+   "command": "3",
+   "response": "0|Subtotal: 17.24 + 2.76 = 20.00",
+   "ok": true
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-28T15:54:51.264",
+   "command": "10023.20",
+   "response": "0|Pago: 23.20|Pendiente: -3.20",
+   "ok": true
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-28T15:54:51.412",
+   "command": "101",
+   "response": "0|Factura 6|Total: 20.00|Impreso:13",
+   "ok": true
   }
  ],
  "serial_number": "MLTFHKA001",
@@ -179,23 +284,23 @@
  "mode": "fiscal",
  "memory_status": "ok",
  "current_state": "waiting",
- "fiscal_counter": 3,
- "invoice_counter": 3,
+ "fiscal_counter": 6,
+ "invoice_counter": 6,
  "credit_note_counter": 0,
  "debit_note_counter": 0,
  "non_fiscal_counter": 0,
  "z_report_counter": 2,
  "x_report_counter": 5,
  "daily_closure_counter": 2,
- "total_sales": 62.5,
- "total_tax": 7.6628352490421445,
+ "total_sales": 126.5,
+ "total_tax": 16.49042145593869,
  "total_discounts": 0,
  "total_surcharges": 0,
- "daily_sales": 10,
- "daily_tax": 1.3793103448275854,
+ "daily_sales": 74,
+ "daily_tax": 10.206896551724132,
  "daily_discounts": 0,
  "daily_surcharges": 0,
- "daily_invoices": 1,
+ "daily_invoices": 4,
  "daily_credit_notes": 0,
  "daily_debit_notes": 0,
  "daily_non_fiscal": 0,
@@ -209,8 +314,8 @@
    "tax": 0
   },
   "general": {
-   "base": 8.620689655172415,
-   "tax": 1.3793103448275854
+   "base": 63.79310344827587,
+   "tax": 10.206896551724132
   },
   "reduced": {
    "base": 0,
@@ -253,7 +358,9 @@
    "tax": 0
   }
  },
- "payment_totals": {},
+ "payment_totals": {
+  "cash": 55.67999999999999
+ },
  "company": {
   "rif": "J-31055823-7",
   "razon_social": "DISTRIBUIDORA ANDELINA, C.A.",
@@ -313,8 +420,8 @@
  "reference_serial": "",
  "audit_memory_number": 1,
  "audit_memory_total": 4,
- "audit_memory_free": 3.4970703125,
- "audit_memory_used": 0.5029296875,
+ "audit_memory_free": 3.494140625,
+ "audit_memory_used": 0.505859375,
  "z_reports": [
   {
    "type": "Z",
@@ -1187,15 +1294,195 @@
     "total": 10.0,
     "doc_type": "invoice"
    }
+  },
+  {
+   "id": 11,
+   "kind": "receipt",
+   "title": "FACTURA FISCAL N° 00000004",
+   "ts": "2026-11-28T15:13:43",
+   "brand": "TFHKA",
+   "lines": [
+    "       DISTRIBUIDORA ANDELINA, C.A.       ",
+    "            RIF: J-31055823-7             ",
+    "   AV. PRINCIPAL DE LAS MERCEDES, EDIF.   ",
+    "      TORRE AZUL, PISO 4, OFIC. 401       ",
+    "   CHACAO - CARACAS - DISTRITO CAPITAL    ",
+    "            Telf: 0212-9512204            ",
+    " Rep. Legal: MARIA ELENA RODRIGUEZ SUAREZ ",
+    "            - C.I. V-10234567             ",
+    "   Actividad: COMERCIO AL POR MENOR DE    ",
+    "     PRODUCTOS ALIMENTICIOS Y BEBIDAS     ",
+    "          CONTRIBUYENTE ESPECIAL          ",
+    "         AGENTE DE RETENCION IVA          ",
+    "==========================================",
+    "              FACTURA FISCAL              ",
+    "               N° 00000004                ",
+    "           28/11/2026  15:13:43           ",
+    "==========================================",
+    "CLIENTE:",
+    "  CONSUMIDOR FINAL",
+    "------------------------------------------",
+    "   CANT DESCRIPCION          PREC  IVA   IMPORTE",
+    "------------------------------------------",
+    "  2.000 Sazón completo 50    8.00  G16     16.00",
+    "  1.000 Sazón completo 50    8.00  G16      8.00",
+    "------------------------------------------",
+    "SUBTOTAL:                            24,00",
+    "  BASE IVA 16%:                      20,69",
+    "  IVA 16%:                            3,31",
+    "==========================================",
+    "TOTAL Bs.:                           24,00",
+    "==========================================",
+    "EFECTIVO:                             9,28",
+    "------------------------------------------",
+    "  SON: VEINTICUATRO CON 00/100",
+    "------------------------------------------",
+    "MAQUINA:                        MLTFHKA001",
+    "RIF MAQ.:                     J-31055823-7",
+    "COND. PAGO:              CONTADO / CRÉDITO",
+    "        ART. 63 Ley IVA - Ley Org.        ",
+    "     Simplificacion y Racionalizacion     ",
+    "          del Proceso Tributario          ",
+    "------------------------------------------",
+    "          GRACIAS POR SU COMPRA           ",
+    "     * * * * * * * * * * * * * * * *      ",
+    "         DOCUMENTO FISCAL DIGITAL         ",
+    "       SIMULADOR - NO VALOR FISCAL        "
+   ],
+   "meta": {
+    "number": 4,
+    "total": 24.0,
+    "doc_type": "invoice"
+   }
+  },
+  {
+   "id": 12,
+   "kind": "receipt",
+   "title": "FACTURA FISCAL N° 00000005",
+   "ts": "2026-11-28T15:54:35",
+   "brand": "TFHKA",
+   "lines": [
+    "       DISTRIBUIDORA ANDELINA, C.A.       ",
+    "            RIF: J-31055823-7             ",
+    "   AV. PRINCIPAL DE LAS MERCEDES, EDIF.   ",
+    "      TORRE AZUL, PISO 4, OFIC. 401       ",
+    "   CHACAO - CARACAS - DISTRITO CAPITAL    ",
+    "            Telf: 0212-9512204            ",
+    " Rep. Legal: MARIA ELENA RODRIGUEZ SUAREZ ",
+    "            - C.I. V-10234567             ",
+    "   Actividad: COMERCIO AL POR MENOR DE    ",
+    "     PRODUCTOS ALIMENTICIOS Y BEBIDAS     ",
+    "          CONTRIBUYENTE ESPECIAL          ",
+    "         AGENTE DE RETENCION IVA          ",
+    "==========================================",
+    "              FACTURA FISCAL              ",
+    "               N° 00000005                ",
+    "           28/11/2026  15:54:35           ",
+    "==========================================",
+    "CLIENTE:",
+    "  CONSUMIDOR FINAL",
+    "------------------------------------------",
+    "   CANT DESCRIPCION          PREC  IVA   IMPORTE",
+    "------------------------------------------",
+    "  1.000 SAZON 500G          20.00  G16     20.00",
+    "------------------------------------------",
+    "SUBTOTAL:                            20,00",
+    "  BASE IVA 16%:                      17,24",
+    "  IVA 16%:                            2,76",
+    "==========================================",
+    "TOTAL Bs.:                           20,00",
+    "==========================================",
+    "EFECTIVO:                            23,20",
+    "CAMBIO:                               3,20",
+    "------------------------------------------",
+    "  SON: VEINTE CON 00/100",
+    "------------------------------------------",
+    "MAQUINA:                        MLTFHKA001",
+    "RIF MAQ.:                     J-31055823-7",
+    "COND. PAGO:              CONTADO / CRÉDITO",
+    "        ART. 63 Ley IVA - Ley Org.        ",
+    "     Simplificacion y Racionalizacion     ",
+    "          del Proceso Tributario          ",
+    "------------------------------------------",
+    "          GRACIAS POR SU COMPRA           ",
+    "     * * * * * * * * * * * * * * * *      ",
+    "         DOCUMENTO FISCAL DIGITAL         ",
+    "       SIMULADOR - NO VALOR FISCAL        "
+   ],
+   "meta": {
+    "number": 5,
+    "total": 20.0,
+    "doc_type": "invoice"
+   }
+  },
+  {
+   "id": 13,
+   "kind": "receipt",
+   "title": "FACTURA FISCAL N° 00000006",
+   "ts": "2026-11-28T15:54:51",
+   "brand": "TFHKA",
+   "lines": [
+    "       DISTRIBUIDORA ANDELINA, C.A.       ",
+    "            RIF: J-31055823-7             ",
+    "   AV. PRINCIPAL DE LAS MERCEDES, EDIF.   ",
+    "      TORRE AZUL, PISO 4, OFIC. 401       ",
+    "   CHACAO - CARACAS - DISTRITO CAPITAL    ",
+    "            Telf: 0212-9512204            ",
+    " Rep. Legal: MARIA ELENA RODRIGUEZ SUAREZ ",
+    "            - C.I. V-10234567             ",
+    "   Actividad: COMERCIO AL POR MENOR DE    ",
+    "     PRODUCTOS ALIMENTICIOS Y BEBIDAS     ",
+    "          CONTRIBUYENTE ESPECIAL          ",
+    "         AGENTE DE RETENCION IVA          ",
+    "==========================================",
+    "              FACTURA FISCAL              ",
+    "               N° 00000006                ",
+    "           28/11/2026  15:54:51           ",
+    "==========================================",
+    "CLIENTE:",
+    "  CONSUMIDOR FINAL",
+    "------------------------------------------",
+    "   CANT DESCRIPCION          PREC  IVA   IMPORTE",
+    "------------------------------------------",
+    "  1.000 SAZON 500G          20.00  G16     20.00",
+    "------------------------------------------",
+    "SUBTOTAL:                            20,00",
+    "  BASE IVA 16%:                      17,24",
+    "  IVA 16%:                            2,76",
+    "==========================================",
+    "TOTAL Bs.:                           20,00",
+    "==========================================",
+    "EFECTIVO:                            23,20",
+    "CAMBIO:                               3,20",
+    "------------------------------------------",
+    "  SON: VEINTE CON 00/100",
+    "------------------------------------------",
+    "MAQUINA:                        MLTFHKA001",
+    "RIF MAQ.:                     J-31055823-7",
+    "COND. PAGO:              CONTADO / CRÉDITO",
+    "        ART. 63 Ley IVA - Ley Org.        ",
+    "     Simplificacion y Racionalizacion     ",
+    "          del Proceso Tributario          ",
+    "------------------------------------------",
+    "          GRACIAS POR SU COMPRA           ",
+    "     * * * * * * * * * * * * * * * *      ",
+    "         DOCUMENTO FISCAL DIGITAL         ",
+    "       SIMULADOR - NO VALOR FISCAL        "
+   ],
+   "meta": {
+    "number": 6,
+    "total": 20.0,
+    "doc_type": "invoice"
+   }
   }
  ],
- "print_job_seq": 10,
+ "print_job_seq": 13,
  "tax_rates": {
   "additional": 30,
   "general": 16,
   "reduced": 8
  },
  "tax_type": 1,
- "last_invoice_date": "2026-11-15T18:32:54-04:00",
+ "last_invoice_date": "2026-11-28T15:54:51-04:00",
  "last_z_report_date": "2026-10-08T18:24:51-04:00"
 }
